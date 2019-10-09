@@ -25,7 +25,10 @@ download list in wiki of
 - https://youtu.be/Y1joksnUW04?t=121 - Get a direct image link from Google Drive - YouTube
 ![](http://i3.ytimg.com/vi/Y1joksnUW04/hqdefault.jpg)
 https://photos.app.goo.gl/W17hbyRZs8QvL2ke6
+### https://drive.google.com/uc?id=
 ![https://photos.app.goo.gl/W17hbyRZs8QvL2ke6](https://photos.app.goo.gl/W17hbyRZs8QvL2ke6)
+https://drive.google.com/uc?id=
+![](https://drive.google.com/uc?id=W17hbyRZs8QvL2ke6)
 
 - anki app ?? site of 
 
