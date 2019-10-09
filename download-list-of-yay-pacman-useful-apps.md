@@ -1,0 +1,18 @@
+Welcome to the useful_unix_linux_bsd wiki!
+
+download list in wiki of 
+
+135 aur/libreoffice-extension-greek-dictionary 1.1.0-2 (+3 0.00%) 
+    Greek dictionary from the OpenOffice.org project that works on LibreOffice
+
+134 aur/dictionary 1.10-1 (+3 0.00%) 
+    Emacs interface to dictd dictionary servers.
+
+
+81 aur/goldendict-qt5-git 1.5.0.RC2.369.gade20fc1-1 (+14 0.03%) 
+    Feature-rich dictionary lookup program
+80 aur/latin-words 1.97FC-6 (+15 0.00%) 
+    William Whitaker's Latin-English-Latin intelligent dictionary and Latin text analyser.
+
+6 extra/gnome-dictionary 3.26.1-1 (503.6 KiB 2.6 MiB) [gnome] 
+    Look up words in dictionary sources
