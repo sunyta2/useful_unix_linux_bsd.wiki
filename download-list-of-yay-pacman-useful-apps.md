@@ -29,6 +29,8 @@ https://photos.app.goo.gl/W17hbyRZs8QvL2ke6
 ![https://photos.app.goo.gl/W17hbyRZs8QvL2ke6](https://photos.app.goo.gl/W17hbyRZs8QvL2ke6)
 https://drive.google.com/uc?id=
 ![](https://drive.google.com/uc?id=W17hbyRZs8QvL2ke6)
+https://drive.google.com/file/d/11kOeBl5_0ShLw0TNrZQC4U6Gqk_FN73J/view?usp=sharing ### this is work! only in Google Drive but not Photo link
+![](https://drive.google.com/uc?id=11kOeBl5_0ShLw0TNrZQC4U6Gqk_FN73J)
 
 - anki app ?? site of 
 
