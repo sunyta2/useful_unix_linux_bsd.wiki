@@ -20,6 +20,12 @@ download list in wiki of
 ### golden dicitionary is very useful in referencing.
 -- maybe more useful in saved in gdrive.
 
+-HHHhttp://i3.ytimg.com/vi/{~~~~~~~~~~~~}/hqdefault.jpg HHH
+
+- https://youtu.be/Y1joksnUW04?t=121 - Get a direct image link from Google Drive - YouTube
+![](http://i3.ytimg.com/vi/Y1joksnUW04/hqdefault.jpg)
+
+
 - anki app ?? site of 
 
 ![](http://i3.ytimg.com/vi/DYWvvQEvPVU/hqdefault.jpg)
