@@ -24,4 +24,4 @@ download list in wiki of
 
 ![](http://i3.ytimg.com/vi/DYWvvQEvPVU/hqdefault.jpg)
 # 123
-![](http://i3.ytimg.com/vi/fWqBmmPQP40/hqdefault.jpg)
+![27c3: Reverse Engineering the MOS 6502 CPU (en) Christiaan008 Recommended for you](http://i3.ytimg.com/vi/fWqBmmPQP40/hqdefault.jpg)
