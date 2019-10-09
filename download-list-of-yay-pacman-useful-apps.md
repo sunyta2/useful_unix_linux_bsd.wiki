@@ -16,3 +16,10 @@ download list in wiki of
 
 6 extra/gnome-dictionary 3.26.1-1 (503.6 KiB 2.6 MiB) [gnome] 
     Look up words in dictionary sources
+
+### golden dicitionary is very useful in referencing.
+-- maybe more useful in saved in gdrive.
+
+- anki app ?? site of 
+
+![](http://i3.ytimg.com/vi/DYWvvQEvPVU/hqdefault.jpg)
