@@ -18,7 +18,8 @@ download list in wiki of
     Look up words in dictionary sources
 
 ### golden dicitionary is very useful in referencing.
--- maybe more useful in saved in gdrive.
+-- maybe more useful in saved in gdrive.<br/>
+GitHub - goldendict/goldendict: A feature-rich dictionary lookup program, supporting multiple dictionary formats (StarDict/Babylon/Lingvo/Dictd) and online dictionaries, featuring perfect article rendering with the complete markup, illustrations and other content retained, and allowing you to type in words without any accents or correct case.: https://github.com/goldendict/goldendict <br/>
 
 -HHHhttp://i3.ytimg.com/vi/{~~~~~~~~~~~~}/hqdefault.jpg HHH
 
